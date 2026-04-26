@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+.jupyter/
+
+# Data & Models (Keep in gitignore - don't commit large files)
+*.mp4
+*.avi
+*.mov
+*.mkv
+data/
+datasets/
+cropped_faces/
+edge_bands/
+models/
+*.pth
+*.bin
+*.h5
+*.pkl
+*.pickle
+
+# Large result files
+results/
+*.csv
+*.json
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+Thumbs.db
+.DS_Store
+*.bak
+
+# Project-specific
+submit_preprocessing.sbatch
+.azure/
+.vscode/
+*.md~
